@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>single</title>
+</head>
+<body>
+    {% extends "base.html" %}
+{% block content %}
+<div class="note-card">
+    <h3>{{ note.title }}</h3>
+    <p>{{ note.content }}</p>
+    <small class="text-muted">Created at: {{ note.created_at }}</small>
+    <br><br>
+    <a href="/viewall" class="btn btn-secondary">Back</a>
+</div>
+{% endblock %}
+
+</body>
+</html>
